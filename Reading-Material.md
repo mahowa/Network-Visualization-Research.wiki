@@ -1,14 +1,14 @@
 ## Pre-project readings
 
-### Exploring and Making Sense of Large Graphs
+### 1. Exploring and Making Sense of Large Graphs
 Download
-### Modularity and community structure in networks
+### 2. Modularity and community structure in networks
 Download
-### Modularity, Community Structure and, Spectral Properties of Networks
+### 3. Modularity, Community Structure and, Spectral Properties of Networks
 Download
-### Multilevel Agglomerative Edge Bundling for Visualizing Large Graphs
+### 4. Multilevel Agglomerative Edge Bundling for Visualizing Large Graphs
 Download
-### Topological Fisheye Views for Visualizing Large Graphs
+### 5. Topological Fisheye Views for Visualizing Large Graphs
 Download
-### Visualizing large graphs
+### 6. Visualizing large graphs
 Download
