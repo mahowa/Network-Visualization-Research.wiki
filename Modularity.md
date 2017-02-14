@@ -93,19 +93,35 @@ Algorithms:
 [Community detection in complex networks using Extremal Opt imization](https://arxiv.org/pdf/cond-mat/0501368.pdf)
 //TODO summarize
 
+[Detecting the overlapping and hierarchical community structure in complex networks](https://arxiv.org/pdf/0802.1218.pdf)
+
+
+
 
 ***
 
 
 2) [Modularity, Community Structure and, Spectral Properties of Networks](https://drive.google.com/open?id=0B6sjjfAiYdbzMndJQlhoVTZ4YzQ)
 
-   **Notes**:
-
-             * Def. Modularity: Q = (number of edges within groups) - (expected number within groups)
-             * Def.Modularity is the degree to which a system's components may be separated and recombined.
+![Def. Modularity](http://imageshack.com/a/img922/4607/XRWBtJ.png)
+_Modularity is the degree to which a system's components may be separated and recombined_
 
 
+### Minimum Cut Partitioning
+![Minimum Cut](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Min_cut_example.svg/330px-Min_cut_example.svg.png)
 
+_In graph theory, a minimum cut of a graph is a cut (a partition of the vertices of a graph into two disjoint subsets that are joined by at least one edge) that is minimal in some sense._
+
+
+### Calculating Modularity (AGAIN)
+
+![Pij](http://imageshack.com/a/img921/3853/sJigxQ.png)
+
+![Aij](http://imageshack.com/a/img922/5153/3XH8wG.png)
+
+![Equation for modularity](http://imageshack.com/a/img922/8165/kURgXz.png)
+
+![Linear Combination](http://imageshack.com/a/img924/7467/PbpNH9.png)
 ***
 
 # [Examples](https://github.com/mahowa/Network-Visualization-Research/wiki/Modularity-Examples)
