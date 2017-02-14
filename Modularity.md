@@ -110,7 +110,7 @@ _Modularity is the degree to which a system's components may be separated and re
 ### Minimum Cut Partitioning
 ![Minimum Cut](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Min_cut_example.svg/330px-Min_cut_example.svg.png)
 
-_In graph theory, a minimum cut of a graph is a cut (a partition of the vertices of a graph into two disjoint subsets that are joined by at least one edge) that is minimal in some sense._
+_In graph theory, a minimum cut of a graph is a cut (a partition of the vertices of a graph into two disjoint subsets that are joined by at least one edge) that is minimal in some sense._ [Link](https://en.wikipedia.org/wiki/Minimum_cut)
 
 
 ### Calculating Modularity (AGAIN)
@@ -122,6 +122,30 @@ _In graph theory, a minimum cut of a graph is a cut (a partition of the vertices
 ![Equation for modularity](http://imageshack.com/a/img922/8165/kURgXz.png)
 
 ![Linear Combination](http://imageshack.com/a/img924/7467/PbpNH9.png)
+
+### Spectral properties of modularity matrix
+
+● Vector (1, 1, 1, . . .) is always an eigenvector of B with eigenvalue zero
+
+● Eigenvalues can be either positive or negative – So long as there is any positive eigenvalue we will never put all vertices in the same group
+
+● But there may be no positive eigenvalues – All vertices in same group gives highest modularity – We call such networks indivisible
+
+### Dividing into more than two groups
+
+● Simplest approach is repeated division into two groups – Divide in two, then divide those parts in two, etc.
+
+● Stop when there is no division that will increase the modularity – But this is precisely when the subgraph is indivisible – Stop when there are no positive eigenvalues of the modularity matrix
+
+
+
+
+**Community centrality**: The magnitude of the vertex vectors measures how large a contribution they can make to the modularity.
+
+**Core/Periphery Structure**: The angle that the vertex vectors make to the community vectors. (i.e., how close a vertex is to the middle of the group it belongs to)
+
+
+
 ***
 
 # [Examples](https://github.com/mahowa/Network-Visualization-Research/wiki/Modularity-Examples)
