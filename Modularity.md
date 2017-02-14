@@ -71,6 +71,11 @@ _Additional contribution delta_Q to the modularity upon further dividing a group
 
 //TODO finish grabbing equations  // Ended bottom of page 4 
 
+
+
+![Comparison of modularities for the network divisions  found by the algorithm](http://imageshack.com/a/img924/2880/nExtbA.png)
+_Comparison of modularities for the network divisions found by the algorithm_
+
 ***
 
 
@@ -84,6 +89,9 @@ Algorithms:
 
 * Iterative removal of edges from the network to split it into communities, the edges removed being identified using any one of a number of possible ‘‘betweenness’’ measures, 
 * These measures are, crucially, recalculated after each removal
+
+[Community detection in complex networks using Extremal Opt imization](https://arxiv.org/pdf/cond-mat/0501368.pdf)
+//TODO summarize
 
 
 ***
