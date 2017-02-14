@@ -15,3 +15,9 @@ _Local modularity measure for network clusterizations_
 ![Local modularity measure for network clusterizations](http://www.biochem-caflisch.uzh.ch/static/images/toc/muff05.jpg)
 
 
+## Matrix formation examples
+![Animal Network](http://imageshack.com/a/img921/1271/FzSCrz.png)
+
+![Social Network](http://imageshack.com/a/img921/66/EGMCZ6.png)
+
+![Books on Politics](http://imageshack.com/a/img922/3458/cCFxMN.pn)
