@@ -3,6 +3,11 @@
 ### Initial Readings on Modularity
 1. [Modularity and community structure in networks](https://drive.google.com/open?id=0B6sjjfAiYdbzS3o3NnFRWEtBMmM)
 
+   Notes: Block, Hierarchical clustering, community structure detection 
+![Fig. 1](https://ibb.co/hf1bmF)
+
+The vertices in many networks fall naturally into groups or communities, sets of vertices (shaded) within which there are many edges, with only a smaller number of edges between vertices of different groups.
+
    **Related Works:** 
    http://www.pnas.org/content/103/23/8577?tab=related
 
