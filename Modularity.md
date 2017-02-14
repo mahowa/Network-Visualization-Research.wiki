@@ -26,3 +26,4 @@ Notes: Block, Hierarchical clustering, community structure detection
 
 
 
+# [Examples](https://github.com/mahowa/Network-Visualization-Research/wiki/Modularity-Examples)
