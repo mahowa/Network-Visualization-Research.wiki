@@ -21,3 +21,9 @@ _Local modularity measure for network clusterizations_
 ![Social Network](http://imageshack.com/a/img921/66/EGMCZ6.png)
 
 ![Books on Politics](http://imageshack.com/a/img922/3458/cCFxMN.pn)
+
+## Centrality
+
+![Centrality 1](http://imageshack.com/a/img923/5030/AQbnRV.png)
+
+![Centrality 2](http://imageshack.com/a/img921/2185/bnagZv.png)
