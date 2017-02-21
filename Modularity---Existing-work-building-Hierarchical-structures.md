@@ -7,3 +7,7 @@
 [Modular structure of brain functional networks: breaking the resolution limit by Surprise](http://www.nature.com/articles/srep19250)
 
 [Gene duplication and hierarchical modularity in intracellular interaction networks](https://pdfs.semanticscholar.org/b2f7/25441bae3ba54cd0e5ae7abce12c6ff89953.pdf)
+
+[Detecting the overlapping and hierarchical community structure in complex networks](https://arxiv.org/pdf/0802.1218.pdf)
+
+[Detecting the overlapping and hierarchical community structure in complex networks](http://journals.aps.org/pre/pdf/10.1103/PhysRevE.69.026113)
