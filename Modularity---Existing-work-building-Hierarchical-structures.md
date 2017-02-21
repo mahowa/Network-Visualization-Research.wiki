@@ -11,3 +11,7 @@
 [Detecting the overlapping and hierarchical community structure in complex networks](https://arxiv.org/pdf/0802.1218.pdf)
 
 [Detecting the overlapping and hierarchical community structure in complex networks](http://journals.aps.org/pre/pdf/10.1103/PhysRevE.69.026113)
+
+[Modularity-Driven Clustering of Dynamic Graphs](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.164.1184&rep=rep1&type=pdf)
+
+[Modularity and anti-modularity in networks with arbitrary degree distribution](https://biologydirect.biomedcentral.com/articles/10.1186/1745-6150-5-32)
