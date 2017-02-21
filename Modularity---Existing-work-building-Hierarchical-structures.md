@@ -1,0 +1,9 @@
+[Hierarchial Structures](https://arxiv.org/pdf/1210.5693.pdf)
+
+[Hierarchical modularity](http://journal.frontiersin.org/article/10.3389/neuro.11.037.2009/full)
+
+[Hierarchical Modularity in Human Brain Functional Networks](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2784301/)
+
+[Modular structure of brain functional networks: breaking the resolution limit by Surprise](http://www.nature.com/articles/srep19250)
+
+[Gene duplication and hierarchical modularity in intracellular interaction networks](https://pdfs.semanticscholar.org/b2f7/25441bae3ba54cd0e5ae7abce12c6ff89953.pdf)
