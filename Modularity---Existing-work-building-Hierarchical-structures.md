@@ -15,3 +15,9 @@
 [Modularity-Driven Clustering of Dynamic Graphs](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.164.1184&rep=rep1&type=pdf)
 
 [Modularity and anti-modularity in networks with arbitrary degree distribution](https://biologydirect.biomedcentral.com/articles/10.1186/1745-6150-5-32)
+
+
+
+
+***
+[Analysis of weighted networks](https://arxiv.org/abs/cond-mat/0407503)
