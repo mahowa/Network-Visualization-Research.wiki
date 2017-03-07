@@ -9,3 +9,7 @@ Modularity Documentation:<br/>
 
 [Fast Modularity Code and Documentation](https://www.cs.unm.edu/~aaron/research/fastmodularity.htm) | C++ Code
 * [Refrences Newmans paper Finding community structure in very large networks](https://arxiv.org/abs/cond-mat/0408187)
+
+
+R<br/>
+* [Modularity of a community structure of a graph](http://igraph.org/r/doc/modularity.igraph.html)
